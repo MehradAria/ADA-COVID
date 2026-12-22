@@ -7,4 +7,23 @@ Reference:
     Article ID 2564022. https://doi.org/10.1155/2022/2564022
 """
 
-__version__ = "1.0.0"
+from .config import SEED, ADAConfig, get_default_config
+from .layers import GradientReversalLayer, L2Normalize
+from .losses import TripletSemiHardLoss, triplet_semihard_loss
+from .models import ADACovidModels, build_all_models, build_inference_model
+
+__version__ = "2.0.0"
+
+__all__ = [
+    "__version__",
+    "SEED",
+    "ADAConfig",
+    "ADACovidModels",
+    "GradientReversalLayer",
+    "L2Normalize",
+    "TripletSemiHardLoss",
+    "build_all_models",
+    "build_inference_model",
+    "get_default_config",
+    "triplet_semihard_loss",
+]
